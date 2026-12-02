@@ -1,0 +1,2 @@
+# Founders (Deluxe): one scrambled Steam ID per line (the Launcher's "Add a tester" writes these).
+d6fbec50da067e3bc46e7e5771585e6c4991eb7ca42f9bc4868e7e61017e577b Founder 2026-12-02
